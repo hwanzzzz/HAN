@@ -1,0 +1,283 @@
+export interface Restaurant {
+  id: string;
+  name: string;
+  category: string;
+  yearEstablished: number;
+  yearsOpen: number;
+  address: string;
+  district: string;
+  description: string;
+  signature: string;
+  rating: number;
+  reviewCount: number;
+  priceRange: string;
+  imageUrl: string;
+  phone: string;
+  openHours: string;
+  tags: string[];
+  lat: number;
+  lng: number;
+}
+
+export const restaurants: Restaurant[] = [
+  {
+    id: "1",
+    name: "을지면옥",
+    category: "냉면",
+    yearEstablished: 1985,
+    yearsOpen: 41,
+    address: "서울 중구 을지로 118-1",
+    district: "중구",
+    description: "40년 넘게 한자리를 지켜온 평양냉면 맛집. 담백하고 깊은 육수가 일품이며, 여름이면 긴 줄이 늘어서는 서울 대표 냉면집입니다.",
+    signature: "평양냉면, 불고기",
+    rating: 4.5,
+    reviewCount: 2847,
+    priceRange: "₩10,000~15,000",
+    imageUrl: "/images/naengmyeon.jpg",
+    phone: "02-2267-2500",
+    openHours: "11:00 - 21:00",
+    tags: ["노포", "평양냉면", "40년전통"],
+    lat: 37.5665,
+    lng: 126.9910,
+  },
+  {
+    id: "2",
+    name: "이남장",
+    category: "설렁탕",
+    yearEstablished: 1978,
+    yearsOpen: 48,
+    address: "서울 중구 주교동 12-1",
+    district: "중구",
+    description: "1978년부터 설렁탕 하나로 승부해온 곳. 뽀얀 국물에 깊은 감칠맛이 살아있어 한 번 맛보면 잊을 수 없는 맛입니다.",
+    signature: "설렁탕, 도가니탕",
+    rating: 4.3,
+    reviewCount: 1923,
+    priceRange: "₩9,000~14,000",
+    imageUrl: "/images/seolleongtang.jpg",
+    phone: "02-2266-0735",
+    openHours: "07:00 - 21:00",
+    tags: ["노포", "설렁탕", "48년전통"],
+    lat: 37.5690,
+    lng: 126.9880,
+  },
+  {
+    id: "3",
+    name: "용금옥",
+    category: "감자탕",
+    yearEstablished: 1932,
+    yearsOpen: 94,
+    address: "서울 마포구 마포대로 186",
+    district: "마포구",
+    description: "1932년 개업한 대한민국에서 가장 오래된 감자탕집 중 하나. 거의 100년에 가까운 역사를 자랑하며, 진하고 구수한 감자탕의 원조입니다.",
+    signature: "감자탕, 뼈해장국",
+    rating: 4.6,
+    reviewCount: 3156,
+    priceRange: "₩8,000~25,000",
+    imageUrl: "/images/gamjatang.jpg",
+    phone: "02-717-0770",
+    openHours: "24시간",
+    tags: ["노포", "감자탕", "90년전통", "원조"],
+    lat: 37.5398,
+    lng: 126.9467,
+  },
+  {
+    id: "4",
+    name: "하동관",
+    category: "곰탕",
+    yearEstablished: 1939,
+    yearsOpen: 87,
+    address: "서울 중구 명동9길 12",
+    district: "중구",
+    description: "1939년 창업 이래 80년 넘게 곰탕 한 가지로 명맥을 이어온 명동의 전설. 맑고 깊은 곰탕 국물이 특징입니다.",
+    signature: "곰탕",
+    rating: 4.4,
+    reviewCount: 4521,
+    priceRange: "₩15,000~18,000",
+    imageUrl: "/images/gomtang.jpg",
+    phone: "02-776-5656",
+    openHours: "07:00 - 16:00",
+    tags: ["노포", "곰탕", "80년전통", "명동"],
+    lat: 37.5636,
+    lng: 126.9850,
+  },
+  {
+    id: "5",
+    name: "우래옥",
+    category: "냉면",
+    yearEstablished: 1946,
+    yearsOpen: 80,
+    address: "서울 중구 창경궁로 62-29",
+    district: "중구",
+    description: "1946년 개업한 서울 평양냉면의 양대 산맥. 소고기 육수의 깊은 맛과 쫄깃한 면발이 조화를 이루는 정통 평양냉면을 맛볼 수 있습니다.",
+    signature: "평양냉면, 불고기",
+    rating: 4.5,
+    reviewCount: 5234,
+    priceRange: "₩13,000~35,000",
+    imageUrl: "/images/naengmyeon2.jpg",
+    phone: "02-2265-0151",
+    openHours: "11:30 - 21:00",
+    tags: ["노포", "평양냉면", "80년전통"],
+    lat: 37.5710,
+    lng: 126.9980,
+  },
+  {
+    id: "6",
+    name: "조선옥",
+    category: "불고기",
+    yearEstablished: 1937,
+    yearsOpen: 89,
+    address: "서울 중구 을지로3길 24",
+    district: "중구",
+    description: "1937년부터 이어져 온 전통 불고기 명가. 숯불에 구워내는 양념 불고기의 달콤한 향기가 을지로 골목을 가득 채웁니다.",
+    signature: "불고기, 갈비",
+    rating: 4.2,
+    reviewCount: 1876,
+    priceRange: "₩15,000~30,000",
+    imageUrl: "/images/bulgogi.jpg",
+    phone: "02-2267-1450",
+    openHours: "11:00 - 22:00",
+    tags: ["노포", "불고기", "89년전통", "을지로"],
+    lat: 37.5660,
+    lng: 126.9920,
+  },
+  {
+    id: "7",
+    name: "남포면옥",
+    category: "밀면",
+    yearEstablished: 1974,
+    yearsOpen: 52,
+    address: "부산 중구 비프광장로 23",
+    district: "부산 중구",
+    description: "부산 밀면의 원조 맛집. 50년이 넘는 세월 동안 변하지 않는 맛으로 부산 시민들의 사랑을 받아온 곳입니다.",
+    signature: "밀면, 비빔밀면",
+    rating: 4.3,
+    reviewCount: 2341,
+    priceRange: "₩7,000~10,000",
+    imageUrl: "/images/milmyeon.jpg",
+    phone: "051-245-2310",
+    openHours: "10:00 - 21:00",
+    tags: ["노포", "밀면", "50년전통", "부산"],
+    lat: 35.0986,
+    lng: 129.0278,
+  },
+  {
+    id: "8",
+    name: "평래옥",
+    category: "냉면",
+    yearEstablished: 1968,
+    yearsOpen: 58,
+    address: "서울 서대문구 연세로 8",
+    district: "서대문구",
+    description: "신촌에서 58년째 자리를 지키고 있는 냉면 맛집. 학생들부터 어르신들까지 모두가 사랑하는 서민 맛집입니다.",
+    signature: "평양냉면, 만두",
+    rating: 4.1,
+    reviewCount: 1567,
+    priceRange: "₩9,000~12,000",
+    imageUrl: "/images/naengmyeon3.jpg",
+    phone: "02-393-5830",
+    openHours: "11:00 - 20:30",
+    tags: ["노포", "냉면", "50년전통", "신촌"],
+    lat: 37.5588,
+    lng: 126.9368,
+  },
+  {
+    id: "9",
+    name: "삼원가든",
+    category: "갈비",
+    yearEstablished: 1976,
+    yearsOpen: 50,
+    address: "서울 강남구 언주로 835",
+    district: "강남구",
+    description: "1976년 개업 이래 50년간 대한민국 갈비 문화를 이끌어온 곳. 넓은 정원과 함께 즐기는 숯불갈비는 특별한 경험입니다.",
+    signature: "숯불갈비, 된장찌개",
+    rating: 4.4,
+    reviewCount: 3890,
+    priceRange: "₩40,000~80,000",
+    imageUrl: "/images/galbi.jpg",
+    phone: "02-548-3030",
+    openHours: "11:30 - 22:00",
+    tags: ["노포", "갈비", "50년전통", "강남"],
+    lat: 37.5172,
+    lng: 127.0342,
+  },
+  {
+    id: "10",
+    name: "마포옥",
+    category: "설렁탕",
+    yearEstablished: 1962,
+    yearsOpen: 64,
+    address: "서울 마포구 마포대로 92",
+    district: "마포구",
+    description: "60년 넘게 마포에서 설렁탕을 끓여온 곳. 진하고 고소한 사골 국물은 겨울철 몸을 녹여주는 최고의 한 그릇입니다.",
+    signature: "설렁탕, 수육",
+    rating: 4.3,
+    reviewCount: 2100,
+    priceRange: "₩10,000~15,000",
+    imageUrl: "/images/seolleongtang2.jpg",
+    phone: "02-715-8201",
+    openHours: "06:00 - 22:00",
+    tags: ["노포", "설렁탕", "60년전통", "마포"],
+    lat: 37.5443,
+    lng: 126.9519,
+  },
+  {
+    id: "11",
+    name: "이문설농탕",
+    category: "설농탕",
+    yearEstablished: 1904,
+    yearsOpen: 122,
+    address: "서울 종로구 돈화문로11가길 4",
+    district: "종로구",
+    description: "1904년 개업, 대한민국에서 가장 오래된 음식점 중 하나. 120년이 넘는 역사를 자랑하는 설농탕의 전설적인 맛집입니다.",
+    signature: "설농탕",
+    rating: 4.5,
+    reviewCount: 6789,
+    priceRange: "₩12,000~16,000",
+    imageUrl: "/images/seolnongtang.jpg",
+    phone: "02-2278-2764",
+    openHours: "08:00 - 21:00",
+    tags: ["노포", "설농탕", "120년전통", "최고령"],
+    lat: 37.5724,
+    lng: 126.9918,
+  },
+  {
+    id: "12",
+    name: "진주회관",
+    category: "콩국수",
+    yearEstablished: 1963,
+    yearsOpen: 63,
+    address: "서울 중구 세종대로11길 26",
+    district: "중구",
+    description: "60년 넘게 여름이면 콩국수로 유명한 서울의 대표 맛집. 고소하고 진한 콩국물은 여름 별미의 정석입니다.",
+    signature: "콩국수, 비빔밥",
+    rating: 4.2,
+    reviewCount: 2456,
+    priceRange: "₩10,000~13,000",
+    imageUrl: "/images/kongguksu.jpg",
+    phone: "02-753-5388",
+    openHours: "11:00 - 21:00",
+    tags: ["노포", "콩국수", "60년전통"],
+    lat: 37.5656,
+    lng: 126.9769,
+  },
+];
+
+export function searchRestaurants(query: string): Restaurant[] {
+  const q = query.toLowerCase();
+  return restaurants.filter(
+    (r) =>
+      r.address.toLowerCase().includes(q) ||
+      r.district.toLowerCase().includes(q) ||
+      r.name.toLowerCase().includes(q) ||
+      r.category.toLowerCase().includes(q) ||
+      r.tags.some((t) => t.toLowerCase().includes(q))
+  );
+}
+
+export function getRestaurantById(id: string): Restaurant | undefined {
+  return restaurants.find((r) => r.id === id);
+}
+
+export function getTopRestaurants(limit: number = 6): Restaurant[] {
+  return [...restaurants].sort((a, b) => b.yearsOpen - a.yearsOpen).slice(0, limit);
+}
